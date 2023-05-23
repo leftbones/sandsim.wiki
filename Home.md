@@ -1,7 +1,9 @@
 Welcome to the SandSim wiki!
 
 Here are some quick navigation links:
-* [[page_name|link_text]]
-* [[page_name|link_text]]
-* [[page_name|link_text]]
-* [[page_name|link_text]]
+* [[Solid Elements|Solid]]
+* [[Liquid Elements|Liquid]]
+* [[Gas Elements|Gas]]
+* [[Powder Elements|Powder]]
+* [[Special Elements|Special]]
+* [[Element Properties|ElementProperties]]
