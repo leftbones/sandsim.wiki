@@ -6,4 +6,4 @@ Here are some quick navigation links:
 * [[Gas Elements|Gas]]
 * [[Powder Elements|Powder]]
 * [[Special Elements|Special]]
-* [[Element Properties|ElementProperties]]
+* [[Element Properties|Element Properties]]
