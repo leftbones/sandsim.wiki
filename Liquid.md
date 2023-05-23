@@ -5,3 +5,6 @@ Liquid elements (typically) move freely and easily and tend to spread out quickl
 * [[Oil]]
 * [[Lava]]
 * [[Acid]]
+* [[Gasoline]]
+* [[Mud]]
+* [[Molten Plastic]]
