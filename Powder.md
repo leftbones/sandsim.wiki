@@ -3,6 +3,7 @@ Powder elements are essentially Solids that can move, but they're separated into
 * [[Sand]]
 * [[Salt]]
 * [[Dirt]]
+* [[Dust]]
 * [[Snow]]
 * [[Ember]]
 * [[Soot]]
