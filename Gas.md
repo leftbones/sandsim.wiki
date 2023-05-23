@@ -5,3 +5,4 @@ Gas elements move freely and rise or fall depending on their weight compared to 
 * [[Methane]]
 * [[Smoke]]
 * [[Steam]]
+* [[Hydrogen]]
